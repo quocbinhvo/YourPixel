@@ -1,0 +1,16 @@
+.main-layout {
+  @apply min-h-screen flex flex-col;
+}
+
+.main-layout-header {
+  @apply w-full;
+}
+
+.main-layout-content {
+  @apply flex-1 w-full;
+}
+
+.main-layout-footer {
+  @apply w-full;
+}
+
